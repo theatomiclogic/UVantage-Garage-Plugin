@@ -31,7 +31,7 @@ You need an Unturned server with RocketMod.
    ```xml
    <Permission Cooldown="0">garage</Permission>
    ```
-4. Restart the server. The log should say `AtomicGarage 1.1.0: ... 63 vehicles with a toy of their own`.
+4. Restart the server. The log should say `AtomicGarage 1.1.1: ... 63 vehicles with a toy of their own`.
 
 **Updating?** Replace the plugin and restart the server. The mod updates through the Workshop. Settings and stored cars stay.
 
