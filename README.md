@@ -1,3 +1,5 @@
+![UVantage Garage](images/steam_header.png)
+
 # UVantage Garage: vehicles as toy cars
 
 A garage plugin for Unturned servers. Vehicles become toy cars that players keep in car cases. Take one out, throw it on the ground, and it unfolds as a hologram into the real vehicle.
@@ -22,19 +24,16 @@ By downloading, you agree to the [UVantage Terms of Service](https://uvantage.ne
 
 You need an Unturned server with RocketMod.
 
-1. Unzip the download into `Servers/<YourServer>/`:
-   - `Rocket/Plugins/AtomicGarage.dll` is the plugin. Only the server needs it.
-   - `Bundles/AtomicGarage/` is the mod with the toys, cases and holograms. **The server and every player need it.**
-2. Get the mod to the players. There is no Workshop page for it yet.
-   - Real server: upload the `AtomicGarage` folder to the Steam Workshop and add the file id to `File_IDs` in `Servers/<YourServer>/WorkshopDownloadConfig.json`. Then remove the copy in `Bundles/`.
-   - Test on your own PC: copy the folder to `Unturned/Bundles/Workshop/Content/` too and restart the game.
+1. Unzip the download and copy `Rocket/Plugins/AtomicGarage.dll` to `Servers/<YourServer>/Rocket/Plugins/`. Only the server needs it.
+2. Add the mod from the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864702234): put `3864702234` into `File_IDs` in `Servers/<YourServer>/WorkshopDownloadConfig.json`. The server and every player then download it by themselves.
+   - The same mod is also in the download, in `Bundles/AtomicGarage/`, for tests without the Workshop. Do not use both at once.
 3. Give players the permission in `Rocket/Permissions.config.xml`. Admins get `garage.admin`.
    ```xml
    <Permission Cooldown="0">garage</Permission>
    ```
 4. Restart the server. The log should say `AtomicGarage 1.1.0: ... 63 vehicles with a toy of their own`.
 
-**Updating?** Replace the plugin and the mod together, on the server and for the players. Settings and stored cars stay.
+**Updating?** Replace the plugin and restart the server. The mod updates through the Workshop. Settings and stored cars stay.
 
 ## Play
 - Craft a case (metal scrap, bars, sheets and cloth) or get one from an admin.
