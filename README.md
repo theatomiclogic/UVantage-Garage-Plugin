@@ -1,8 +1,8 @@
-# AtomicGarage: vehicles as toy cars
+# UVantage Garage: vehicles as toy cars
 
 A garage plugin for Unturned servers. Vehicles become toy cars that players keep in car cases. Take one out, throw it on the ground, and it unfolds as a hologram into the real vehicle.
 
-**[Download Atomic-Garage-Plugin.zip](../../releases/latest/download/Atomic-Garage-Plugin.zip)**
+**[Download UVantage-Garage-Plugin.zip](../../releases/latest/download/UVantage-Garage-Plugin.zip)**
 
 By downloading, you agree to the [UVantage Terms of Service](https://uvantage.net/terms).
 
